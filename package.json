@@ -1,0 +1,14 @@
+{
+  "name": "saucedemo-cy",
+  "version": "1.0.0",
+  "description": "Project to train my skills in cypress using the sauce demo app.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "icarodredd",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.9.0"
+  }
+}
